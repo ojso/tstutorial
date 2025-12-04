@@ -1,0 +1,9 @@
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Node.js
+node_modules/
+package-lock.json
+dist/
+dist-test/
+coverage/
